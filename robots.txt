@@ -1,0 +1,7 @@
+User-Agent: *
+Allow: /
+Disallow: /green-harvest-farm/cart
+Disallow: /green-harvest-farm/checkout
+Disallow: /green-harvest-farm/order
+
+Sitemap: https://pnxxx2547.github.io/green-harvest-farm/sitemap.xml
